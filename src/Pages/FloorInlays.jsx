@@ -94,7 +94,7 @@ const FloorInlays = () => {
             className="relative rounded-2xl overflow-hidden group"
           >
             <img
-              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2053&q=80"
+              src="IMG-20251031-WA0004.jpg"
               alt="Floor Inlays Design"
               className="w-full h-[600px] object-cover rounded-2xl transform group-hover:scale-105 transition-transform duration-700"
             />

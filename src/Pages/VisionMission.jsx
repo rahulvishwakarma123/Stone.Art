@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Target, Eye, ArrowRight } from 'lucide-react';
 
+
 const VisionMission = () => {
   return (
     <div id="vision-mission" className="min-h-screen py-20 bg-gradient-to-br from-gray-900 via-black to-gray-800 relative overflow-hidden">
@@ -60,7 +61,7 @@ const VisionMission = () => {
             className="relative rounded-2xl overflow-hidden"
           >
             <img
-              src="https://images.unsplash.com/photo-1667112063057-56a70bb70072?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHN0b25lJTIwQ3JhZnQlMjAlMjYlMjBIZXJpdGFnZXxlbnwwfDB8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+              src='/IMG-20251031-WA0028.jpg'
               alt="Vision of Stone Art"
               className="w-full h-[400px] object-cover rounded-2xl"
             />
@@ -75,7 +76,7 @@ const VisionMission = () => {
             className="relative rounded-2xl overflow-hidden lg:order-2"
           >
             <img
-              src="https://images.unsplash.com/photo-1675488367379-b2f761bfacef?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHN0b25lJTIwbWlzc2lvbnxlbnwwfDB8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+              src='/IMG-20251031-WA0026.jpg'
               alt="Mission of Stone Art"
               className="w-full h-[400px] object-cover rounded-2xl"
             />

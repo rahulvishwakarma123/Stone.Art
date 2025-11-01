@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Layers, ArrowRight, Quote } from 'lucide-react';
+import image1 from '../assets/gallery/IMG-20251031-WA0026.jpg'
 
 const StoneCladding = () => {
   return (
@@ -120,7 +121,7 @@ const StoneCladding = () => {
             className="relative rounded-2xl overflow-hidden group"
           >
             <img
-              src="https://th.bing.com/th/id/OIP.IxHcC166JRa_liBuwCWGRgAAAA?w=189&h=189&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+              src={image1}
               alt="Stone Cladding Installation"
               className="w-full h-[600px] object-cover rounded-2xl transform group-hover:scale-105 transition-transform duration-700"
             />

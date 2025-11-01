@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Palette, ArrowRight, Quote } from 'lucide-react';
+import image1 from '../assets/gallery/IMG-20251031-WA0018.jpg'
+
 
 const StoneMurals = () => {
   return (
@@ -96,7 +98,7 @@ const StoneMurals = () => {
             className="relative rounded-2xl overflow-hidden group"
           >
             <img
-              src="https://www.bing.com/th/id/OIP.D9CmrmfSYLr32-gWdU-m_wAAAA?w=204&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2"
+              src={image1}
               alt="Stone Murals Artwork"
               className="w-full h-[600px] object-cover rounded-2xl transform group-hover:scale-105 transition-transform duration-700"
             />

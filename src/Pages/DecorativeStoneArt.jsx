@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles, ArrowRight, Quote, Gem, Award, Star } from 'lucide-react';
+import image from '../assets/gallery/IMG-20251031-WA0007.jpg'
 
 const DecorativeStoneArt = () => {
   return (
@@ -119,7 +120,7 @@ const DecorativeStoneArt = () => {
             className="relative rounded-2xl overflow-hidden group"
           >
             <img
-              src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+              src={image}
               alt="Decorative Stone Art Sculpture"
               className="w-full h-[600px] object-cover rounded-2xl transform group-hover:scale-105 transition-transform duration-700"
             />
